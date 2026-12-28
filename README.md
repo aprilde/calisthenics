@@ -2,7 +2,7 @@
 
 A personal calisthenics trainer — a small, installable web app (PWA) that helps a beginner learn bodyweight skills and advance safely over time. No account, no login, works offline, and your data stays on your device.
 
-![App icon: a bold white “C” on a coral circle](icon-512.png)
+<img src="icon-512.png" alt="App icon: a bold white C on a coral circle" width="96">
 
 ## What it does
 
